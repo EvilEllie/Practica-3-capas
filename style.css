@@ -1,0 +1,80 @@
+/* Este archivo es donde definimos como va a ser todo el diseño de
+la pagina */
+
+
+/* Aqui se define todo lo que esta en toda la pagina, el fondo, 
+y como y donde estan acomodadas las cosas */
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url(jax.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+
+/* Aqui define como se ve la cajita donde esta el contenido */
+.container{
+    background-color: rgb(193, 240, 255);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px 0 rgba(35, 9, 129, 0.1);
+    width: 300px
+}
+
+/* Estilo para el subtitulo */
+h2{
+    color: #333;
+    margin-bottom: 1.5rem;
+}
+
+/* Diseño de los inputs donde el usuario mete la informacion */
+input{
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #000000;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+input:focus{
+    border-color: #00ffd9;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+}
+
+/* Diseño del boton */
+button{
+    width: 100%;
+    padding: 12px;
+    background-color: rgb(117, 213, 246);
+    color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+/* Cuando le pones el mouse encima, el boton cambia de color */
+button:hover{
+    background-color: #5edddb;
+}
+
+/* Define como se ve el resultado y donde*/
+#Resultado{
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #000000;
+    text-align: center;
+}
+
+    

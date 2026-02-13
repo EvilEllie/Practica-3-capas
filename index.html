@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capas</title>
+
+
+    <!-- Esta es la capa de presentacion, osea, aqui definimos lo que va a
+     ver el usuario -->
+
+    <!-- aqui es para mandarnos a la capa donde definimos los estilos -->
+    <link rel="stylesheet" href="style.css">  
+
+    <!-- Esto que sigue es el cuerpo del codigo, aqui se mete todo lo
+     principal con lo que se interactua y como funciona la pagina -->
+</head>
+<body>
+    <!-- div.container tab -->
+    <div class="container">
+        <h1 class="ejemplo">Ejemplo Basico</h1>
+        <h2>Suma de dos numeros</h2>
+        <input type="number" id="num1" placeholder="Numero 1"> 
+        <input type="number" id="num2" placeholder="Numero 2">
+        <button onclick="sumar()">SUMAR</button>
+
+        <p id="Resultado"></p>
+
+    </div>
+    
+<!-- Se referencia el Archivo de los datos -->
+<script src="datos.js"></script>
+
+<!-- Se referencia el Archivo de la logica -->
+<script src="logica.js"></script>
+
+</body>
+</html>
+
+<!-- ELEMENTOS Clase e ID 
+ Btn -> Eventos 
+ -->
+
+ <!-- Flujo -->
+  <!-- 
+    -Se ingresan los datos
+    -El usuario presiona el voton
+    -Se ejecuta la funcion
+    -Se obtienen los valores
+    -Se muestra el resultado 
+   -->
